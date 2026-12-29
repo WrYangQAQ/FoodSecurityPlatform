@@ -1,4 +1,4 @@
-namespace FSSystem.Enum
+﻿namespace FSSystem.Enum
 {
     public enum ResponseCode
     {
